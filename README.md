@@ -1,16 +1,77 @@
-# React + Vite
+# NOIRÉ — The Art of Fine Dining
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, elegant and responsive restaurant website designed for a luxury fine-dining experience.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit NOIRÉ Website](https://noire-restaurant-nu.vercel.app/)
 
-## React Compiler
+## 📌 About The Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+NOIRÉ is a luxury restaurant website created to showcase an elegant dining experience through a modern editorial design, beautiful food imagery, and interactive features.
 
-## Expanding the ESLint configuration
+The project focuses on clean layouts, smooth navigation, responsive design, and an engaging user experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- Elegant luxury restaurant design
+- Responsive mobile navigation
+- Interactive food menu with category filters
+- Food gallery section
+- Reservation request form with confirmation message
+- Smooth scrolling navigation
+- Back-to-top button
+- Custom browser favicon
+- SEO-friendly page title and description
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/zainabsaeed126/noire-restaurant.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd noire-restaurant
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## 📷 Project Preview
+
+Visit the live demo to explore the complete website.
+
+## 👩‍💻 Developer
+
+**Zainab Saeed**
+
+BS Artificial Intelligence Student
+
+[GitHub Profile](https://github.com/zainabsaeed126)
+
+---
+
+*Designed and developed as a web development portfolio project.*
