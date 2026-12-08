@@ -61,6 +61,7 @@ The project focuses on clean layouts, smooth navigation, responsive design, and 
 5. Open the local URL shown in your terminal.
 
 ## 📷 Project Preview
+![NOIRÉ Website Preview](public/noire-preview.png)
 
 Visit the live demo to explore the complete website.
 
