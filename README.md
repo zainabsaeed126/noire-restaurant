@@ -68,6 +68,8 @@ The project focuses on clean layouts, smooth navigation, responsive design, and 
 
 ![NOIRÉ Website Preview](public/gallery-preview.png)
 
+![NOIRÉ Website Preview](public/reserve-preview.png)
+
 Visit the live demo to explore the complete website.
 
 ## 👩‍💻 Developer
